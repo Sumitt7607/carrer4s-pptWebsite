@@ -17,7 +17,8 @@ import { Button } from "@/components/ui/button";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import AnimatedBackground from "@/components/AnimatedBackground";
-
+import { Testimonial } from "@/components/TestimonialCard";
+import { TestimonialsCarousel } from "@/components/TestimonialsCarousel";
 const specializations = [
   {
     id: "cse",
@@ -428,7 +429,7 @@ const BTech = () => {
           </motion.div>
         </div>
       </section>
-
+      <TestimonialsCarousel />
       <Footer />
     </div>
   );
